@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>product list</title>
+
+    <nav>
+        <a href="/frontend/addproduct.html">Add Product</a>
+        <a href="/frontend/deleteproduct.html">deleteproduct</a>
+        <a href="/frontend/editproduct.html">Edit list</a>
+    </nav>
+</head>
+<body>
+    <table>
+        <tr>
+            <th>product ID</th>
+            <th>product Name</th>
+            <th>product Price</th>
+            <th>quantity</th>
+            <th>product details</th>
+            <th>image url</th>
+        </tr>
+
+        <tr>
+            <td>{{pid}}</td>
+            <td>{{pname}}</td>
+            <td>{{price}}</td>
+            <td>{{quantity}}</td>
+            <td>{{details}}</td>
+            <td><img src="{{imageurl}}" alt="Product Image" width="100"></td>
+        </tr>
+    </table>
+</body>
+</html>

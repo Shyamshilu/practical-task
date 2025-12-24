@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add products</title>
+
+    
+    <nav>
+        <a href="/frontend/editproduct.html">Edit Product</a>
+        <a href="/frontend/deleteproduct.html">Delete Product</a>
+        <a href="/frontend/list.html">product list</a>
+    </nav>
+</head>
+<body>
+    <form method="post" target="list.html">
+        <h1>Add products</h1>
+        
+        <label>product name:</label>
+        <input type="text" name="pname" required><br><br>
+        <label>product price:</label>
+        <input type="number" name="price" required><br><br>
+        <label>quantity:</label>
+        <input type="number" name="quantity" required><br><br>
+        <label>product details:</label>
+        <input type="text" name="details" required><br><br>
+        <label>image url:</label>
+        <input type="text" name="imageurl" required><br><br>   
+        
+        <input type="submit" value="Add Product">
+    </form>
+</body>
+</html>
